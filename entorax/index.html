@@ -596,6 +596,9 @@ return api;
 /* ---------- CA ---------- */
 /* Paste the address here on launch, e.g. "0xAbC...123" */
 const CONTRACT_ADDRESS = "";
+/* GitBook docs: paste your GitBook link here, e.g. "https://entorax.gitbook.io/docs". The Docs tab then opens it. */
+const DOCS_URL = "";
+if(DOCS_URL){ document.querySelectorAll('a[href="#docs"]').forEach(l=>{ l.href=DOCS_URL; l.target='_blank'; l.rel='noopener'; }); }
 (function(){
   if(CONTRACT_ADDRESS){ document.getElementById('ca').textContent='CA: '+CONTRACT_ADDRESS.slice(0,6)+'…'+CONTRACT_ADDRESS.slice(-4); document.querySelector('.ca-mini').classList.add('live'); document.getElementById('caBig').textContent=CONTRACT_ADDRESS; }
   document.querySelectorAll('[data-copy]').forEach(btn=>{
