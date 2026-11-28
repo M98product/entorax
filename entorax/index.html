@@ -217,8 +217,8 @@ h2{font-size:clamp(30px,4.2vw,60px);margin-top:14px}
 
 footer{background:var(--bg)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:22px 90px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
-footer .doc-btn{text-transform:none;letter-spacing:0;font:600 13px var(--f-body);color:var(--fg);border-color:var(--line-2)}
-footer .doc-btn:hover{border-color:var(--lime);color:var(--lime)}
+footer .foot-link{color:var(--muted);text-decoration:none}
+footer .foot-link:hover{color:var(--lime)}
 
 .hud{position:fixed;right:max(16px,calc(env(safe-area-inset-right,0px) + 16px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:40;background:rgba(12,27,37,.9);backdrop-filter:blur(8px);border:1px solid var(--line-2);border-radius:999px;display:flex;align-items:center;gap:10px;padding:6px 6px 6px 14px;font:500 11px var(--f-mono);letter-spacing:.08em;color:var(--muted)}
 body[data-view="agents"] .hud{display:none}
@@ -271,7 +271,7 @@ header .mnav{display:none}
     Entorax
   </a>
   <nav aria-label="Main">
-    <a href="#home">Home</a><a href="#how">How it works</a><a href="#agents">AI Space <span class="ai">AI</span></a><a href="#token">$ENTORAX</a><a href="#docs">Docs</a>
+    <a href="#home">Home</a><a href="#how">How it works</a><a href="#agents">AI Space <span class="ai">AI</span></a><a href="#token">$ENTORAX</a>
   </nav>
   <div class="ca-mini" title="$ENTORAX contract address">
     <span class="tk">$ENTORAX</span>
@@ -282,7 +282,7 @@ header .mnav{display:none}
   <a class="btn sm primary" href="#agents">Launch app</a>
 </div>
 <div class="wrap mnav" aria-label="Main mobile">
-  <a href="#home">Home</a><a href="#how">How it works</a><a href="#agents">AI Space</a><a href="#token">$ENTORAX</a><a href="#docs">Docs</a>
+  <a href="#home">Home</a><a href="#how">How it works</a><a href="#agents">AI Space</a><a href="#token">$ENTORAX</a>
 </div></header>
 
 <main>
@@ -429,7 +429,7 @@ header .mnav{display:none}
   </div></div></section>
 </main>
 
-<footer><div class="wrap mono"><span>© 2026 Entorax</span><span>entorax.app</span><span>Built on Elysium</span><a class="btn sm doc-btn" href="#docs"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Read the docs</a></div></footer>
+<footer><div class="wrap mono"><span>© 2026 Entorax</span><span>entorax.app</span><span>Built on Elysium</span><a class="foot-link" href="#docs">Docs</a></div></footer>
 
 <div class="hud" role="group" aria-label="3D scene controls">
   <span class="rec"></span><span class="lbl"><b>4</b> AGENTS ONLINE</span>
